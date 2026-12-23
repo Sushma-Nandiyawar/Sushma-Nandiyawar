@@ -21,14 +21,14 @@ An agent that troubleshoots Kubernetes issues and helps remediate them.
 
 ## 💼 Experience
 
-### Associate DevOps Engineer · Navy Federal Credit Union
+### DevOps Engineer · Navy Federal Credit Union
 *June 2024 – Present*
 
 - Lead cloud infrastructure provisioning and application deployments across multiple Azure environments.
 - Build CI/CD workflows with Azure DevOps, Terraform and GitHub Actions, with container security scanning built in.
 - Unblock production releases for data engineering, infrastructure and MLOps teams, including Databricks migrations and ML deployments.
 
-### Azure Cloud Engineer · Accenture / Avanade
+### Associate Software Engineer(Cloud Native) · Accenture / Avanade
 *January 2021 – July 2022*
 
 - Migrated multi-stack microservices to the cloud, containerizing applications and supporting Kubernetes deployments.
